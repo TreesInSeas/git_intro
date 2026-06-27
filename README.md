@@ -1,1 +1,5 @@
-Hayden Barnes7
+
+Hayden Barnes
+barnehay@oregonstate.edu
+Red
+Allah-Las
